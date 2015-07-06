@@ -1,6 +1,7 @@
 ## Chars that get removed:
 ### Test Special Characters:!-"-#-$-%-&-(-)-*-+-,-.-/-{-}-[-]-~-`-°-´
 ### Test More Special Chars:$-¥-£-¢-§-©-®-¼
+### Test Arrows/Math/Misc:↔-∃-∀-«-∑-†¡-¶-≠-¿-“-≈-√-∫-∞-…-–
 
 ## Accepted Chars
 ### Test Accented Latin:À-Ä-ä-à-â-ö-Å-Û-ø-Ƶ-ƍ-ç
@@ -10,6 +11,3 @@
 ### Test Hebrew:ע-מ-כ
 ### Test Arabic:ص-غ-ج
 ### Test CYK:き-お-ㄢ-官-話-한-국-어
-
-## Currently Tested
-### Test Arrows/Math/Misc:↔-∃-∀-«-∑-†¡-¶-≠-¿-“-≈-√-∫-∞-…-–
