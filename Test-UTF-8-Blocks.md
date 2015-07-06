@@ -12,4 +12,4 @@
 ### Test CYK:き-お-ㄢ-官-話-한-국-어
 
 ## Currently Tested
-### Test Arrows/Math/Misc:↔-∃-∀-æ-«-∑-†¡-¶-≠-¿-“-≈-√-∫-∞-…-–
+### Test Arrows/Math/Misc:↔-∃-∀-«-∑-†¡-¶-≠-¿-“-≈-√-∫-∞-…-–
