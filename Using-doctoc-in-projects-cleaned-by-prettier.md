@@ -4,7 +4,7 @@
 *.md
 ```
 
-However, it's handy to let `prettier` process the markdown files because it performs other useful formatting features. For example, `prettier` make table columns to span equal character lengths, what improves readability.
+However, it's handy to let `prettier` process the markdown files because it performs other useful formatting. For example, `prettier` make table columns to span equal character lengths, what improves readability.
 
 The best solution is to wrap the `doctoc` placeholders with `prettier` ignore tags:
 
